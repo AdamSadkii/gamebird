@@ -1,4 +1,4 @@
-# GAME BIRD
+# GAME BIRD by Adam Elidrissi and Amitbir Singh
 
 # PLAY US ON ITCH.IO!
 https://adamsadkii.itch.io/game-bird
