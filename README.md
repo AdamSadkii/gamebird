@@ -1,5 +1,8 @@
 # GAME BIRD
 
+# PLAY US ON ITCH.IO!
+https://adamsadkii.itch.io/game-bird
+
 game bird, 
 
 flappy birds successor cranked up.
@@ -25,6 +28,3 @@ there are 11 levels and it gets faster each level
 
 <img width="861" height="917" alt="image" src="https://github.com/user-attachments/assets/8a57db2e-62b2-4d47-ad17-1db695e24154" />
 <img width="848" height="913" alt="image" src="https://github.com/user-attachments/assets/a7f4973d-9a7e-444d-bd86-b6309d855b11" />
-
-# PLAY US ON ITCH.IO!
-https://adamsadkii.itch.io/game-bird
